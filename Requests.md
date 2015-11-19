@@ -41,6 +41,26 @@ security open_ports \<url\>  | -
 
 # Response example
 
+Example 1, security:
+```json
+{
+    "component": "514e2247-a4de-47b3-b233-f95dbea8aa1e",
+    "data": {
+        "weakestCipher": "RC4_128",
+        "ecript2Level": 7
+    },
+    "type": "metric",
+    "object": "security",
+    "labels": [
+        "userId-13",
+        "jobId-564d7ecebee8e7369153707a"
+    ],
+    "timestamp": 1447919315,
+    "token": null
+}
+```
+
+Example 2, availability:
 ```json
 {
     "component": "5b3ed408-cb97-4ed0-bbc3-c38623a7010d",
