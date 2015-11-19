@@ -45,7 +45,7 @@ security open_ports \<url\>  | -
 {
     "component": "5b3ed408-cb97-4ed0-bbc3-c38623a7010d",
     "data": {
-        "url": "http://google.com",
+        "url": "http://www.google.com",
         "httpStatusCode": "200"
     },
     "type": "metric",
