@@ -1,14 +1,28 @@
 # Request example
 
+Example 1, security:
 ```json
 {
   "clientId" : "13",
-  "command" : "security tls 192.168.0.101",
+  "command" : "security ecrypt2lvl 192.168.0.102",
   "responseAddress" : "http://192.168.56.101:8008/jobFinished",
   "processors" : [
-    "processors.XmlToJsonConverter", 
-    "processors.TlsCiphersuitesFilter",
-    "processors.TlsEcrypt2Level"
+    "XmlToJsonConverter", 
+    "security.TlsCiphersuitesFilter",
+    "security.TlsEcrypt2Level"
+  ],
+  "adapter" : "adapters.EventHubAdapter"
+}
+```
+
+Example 2, availability:
+```json
+{
+  "clientId" : "13",
+  "command" : "availability http://www.google.com",
+  "responseAddress" : "http://192.168.56.101:8008/jobFinished",
+  "processors" : [
+    "availability.HttpStatusCodeFilter"
   ],
   "adapter" : "adapters.EventHubAdapter"
 }
