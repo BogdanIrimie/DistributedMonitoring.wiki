@@ -19,7 +19,7 @@ Example 2, availability:
 ```json
 {
   "clientId" : "13",
-  "command" : "availability http://www.google.com",
+  "command" : "availability 192.168.0.102",
   "responseAddress" : "http://192.168.56.101:8008/jobFinished",
   "processors" : [
     "availability.HttpStatusCodeFilter"
@@ -65,7 +65,7 @@ Example 2, availability:
 {
     "component": "5b3ed408-cb97-4ed0-bbc3-c38623a7010d",
     "data": {
-        "url": "http://www.google.com",
+        "url": "http://192.168.0.102",
         "httpStatusCode": "200"
     },
     "type": "metric",
