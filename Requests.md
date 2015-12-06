@@ -33,7 +33,7 @@ Example 2, availability:
 
  Commands                  | Filters
 ---------------------------|---------------------
-availability \<url\>         | HttpStatusCodeFilter \| HttpBodyFilter \| HttpStatusCodeABodyFilter
+availability \<url\>         | HttpStatusCodeFilter \| HttpBodyFilter \| HttpStatusCodeAndBodyFilter
 security tls \<url\>         | XmlToJsonConverter & TlsCiphersuitesFilter
 security ecrypt2lvl \<url\>  | XmlToJsonConverter & TlsCiphersuitesFilter & Tlsrypt2Level
 security open_ports \<url\>  | -
