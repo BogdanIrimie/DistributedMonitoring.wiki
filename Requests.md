@@ -1,3 +1,7 @@
+The project uses Swagger to describe the REST interface. Swagger UI can be accessed at: `<ip:port>/swagger-ui.html`
+
+E.g. `http://localhost:8080/swagger-ui.html`
+
 # Request example
 
 Example 1, security:
