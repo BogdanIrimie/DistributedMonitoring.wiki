@@ -1,3 +1,5 @@
-In order to test/stress the system `/deployment/stress_test/ExternalClient.jar` can be used. This small program generates 10 random requests to the system and wait for the results. The requests are build so that the results will be sent back to the ExternalClient program.
+Testing the client can be done via [Locust](http://locust.io) [script](https://github.com/IrimieBogdan/DistributedMonitoring/tree/master/testing).
 
-To terminate the program use `Ctrl + X`.
+The Locust script can be started using: `locust -H <targetAddress:port> -f <Locust script>`
+
+E.g.`locust -H http://localhost:8080 -f ClientRequestTester.py`
