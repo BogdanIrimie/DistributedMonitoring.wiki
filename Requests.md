@@ -10,6 +10,8 @@ Example 1, security:
   "clientId" : "13",
   "command" : "security ecrypt2lvl 192.168.0.102",
   "responseAddress" : "http://192.168.56.101:8008/jobFinished",
+  "repetitions": 3,
+  "repetitionInterval": 100,
   "processors" : [
     "XmlToJsonConverter", 
     "security.TlsCiphersuitesFilter",
@@ -25,6 +27,8 @@ Example 2, availability:
   "clientId" : "13",
   "command" : "availability 192.168.0.102",
   "responseAddress" : "http://192.168.56.101:8008/jobFinished",
+  "repetitions": 5,
+  "repetitionInterval": 300,
   "processors" : [
     "availability.HttpStatusCodeFilter"
   ],
