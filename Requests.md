@@ -43,7 +43,7 @@ Example 2, availability:
 ---------------------------|---------------------
 availability \<url\>         | HttpStatusCodeFilter \| HttpBodyFilter \| HttpStatusCodeAndBodyFilter
 security tls \<url\>         | XmlToJsonConverter & TlsCiphersuitesFilter
-security ecrypt2lvl \<url\>  | XmlToJsonConverter & TlsCiphersuitesFilter & Tlsrypt2Level
+security ecrypt2lvl \<url\>  | XmlToJsonConverter & TlsCiphersuitesFilter & TlsEcrypt2Level
 security open_ports \<url\>  | -
 
 
